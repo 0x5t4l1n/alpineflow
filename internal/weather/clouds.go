@@ -3,8 +3,8 @@ package weather
 import (
 	"math"
 
-	"github.com/alpineflow/alpineflow/internal/animation"
-	"github.com/alpineflow/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/animation"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
 )
 
 func cloudShape(rng *svg.RNG, w, h float64) string {

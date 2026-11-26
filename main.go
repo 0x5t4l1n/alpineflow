@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/alpineflow/alpineflow/internal/landscape"
-	"github.com/alpineflow/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/landscape"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
 )
 
 func main() {

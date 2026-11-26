@@ -5,13 +5,13 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/alpineflow/alpineflow/internal/forest"
-	"github.com/alpineflow/alpineflow/internal/water"
-	"github.com/alpineflow/alpineflow/internal/wildlife"
+	"github.com/0x5t4l1n/alpineflow/internal/forest"
+	"github.com/0x5t4l1n/alpineflow/internal/water"
+	"github.com/0x5t4l1n/alpineflow/internal/wildlife"
 
-	"github.com/alpineflow/alpineflow/internal/mountains"
-	"github.com/alpineflow/alpineflow/internal/svg"
-	"github.com/alpineflow/alpineflow/internal/weather"
+	"github.com/0x5t4l1n/alpineflow/internal/mountains"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/weather"
 )
 
 // Config holds every user-facing knob.

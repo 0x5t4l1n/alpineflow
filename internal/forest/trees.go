@@ -5,7 +5,7 @@ package forest
 import (
 	"math"
 
-	"github.com/alpineflow/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
 )
 
 // pine defines one conifer symbol. snow is 0 (bare green) to 1 (heavily frosted).

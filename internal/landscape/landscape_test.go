@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alpineflow/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
 )
 
 func gen(t *testing.T, c Config) string {

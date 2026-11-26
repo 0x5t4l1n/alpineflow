@@ -4,9 +4,9 @@ import (
 	"math"
 	"sort"
 
-	"github.com/alpineflow/alpineflow/internal/animation"
-	"github.com/alpineflow/alpineflow/internal/svg"
-	"github.com/alpineflow/alpineflow/internal/water"
+	"github.com/0x5t4l1n/alpineflow/internal/animation"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/water"
 )
 
 func depthScale(y float64) float64 { return 0.5 + (y-700)/200*0.9 }

@@ -5,8 +5,8 @@ package water
 import (
 	"math"
 
-	"github.com/alpineflow/alpineflow/internal/animation"
-	"github.com/alpineflow/alpineflow/internal/svg"
+	"github.com/0x5t4l1n/alpineflow/internal/animation"
+	"github.com/0x5t4l1n/alpineflow/internal/svg"
 )
 
 // Y range of the river and waterfall lip positions.
